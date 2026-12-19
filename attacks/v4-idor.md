@@ -51,3 +51,6 @@ Sonuc: (buraya aldigin gercek ciktiyi yapistir - 404 bekleniyor)
 Durum: (DOGRULANACAK)
 Neden: Row-Level Security politikasi + uygulama katmaninda sahiplik kontrolu
 (result[0].user_id != x_user_id) ile baska kullanicinin siparisi engelleniyor.
+
+Guncelleme: Sertlestirilmis surumde sonuc DOGRULANDI - 999 numarali kullanici
+1 numarali siparise (gercek sahibi 555) erisemiyor, 404 Bulunamadi donuyor.
